@@ -43,15 +43,15 @@ k get cert -A
 
 #### 👷 Check out what I'm currently working on
 
-- :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (4 days ago)
+- :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (1 week ago)
 - :octocat: / [jkremser/roadtrip-slc-dallas](https://github.com/jkremser/roadtrip-slc-dallas) -  (2 weeks ago)
-- :octocat: / [jkremser/dotfiles](https://github.com/jkremser/dotfiles) - ~/*  -  Configuration files (2 weeks ago)
-- :octocat: / [kedify/examples](https://github.com/kedify/examples) - Examples, guides and demos around KEDA (3 weeks ago)
-- :octocat: / [jkremser/splunk-flux-otel](https://github.com/jkremser/splunk-flux-otel) -  (3 weeks ago)
+- :octocat: / [jkremser/dotfiles](https://github.com/jkremser/dotfiles) - ~/*  -  Configuration files (3 weeks ago)
+- :octocat: / [kedify/examples](https://github.com/kedify/examples) - Examples, guides and demos around KEDA (4 weeks ago)
+- :octocat: / [jkremser/splunk-flux-otel](https://github.com/jkremser/splunk-flux-otel) -  (4 weeks ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- 🎉 [kedify/otel-add-on](https://github.com/kedify/otel-add-on) ([v0.1.6](https://github.com/kedify/otel-add-on/releases/tag/v0.1.6), 4 days ago) - Bridge between OTel and KEDA api
+- 🎉 [kedify/otel-add-on](https://github.com/kedify/otel-add-on) ([v0.1.6](https://github.com/kedify/otel-add-on/releases/tag/v0.1.6), 1 week ago) - Bridge between OTel and KEDA api
 - 🎉 [kedify/kedr](https://github.com/kedify/kedr) ([v0.0.3](https://github.com/kedify/kedr/releases/tag/v0.0.3), 1 month ago) - Kubernetes Efficiency and Data-driven Recommender
 - 🎉 [kedify/recommender](https://github.com/kedify/recommender) ([v0.3.0](https://github.com/kedify/recommender/releases/tag/v0.3.0), 1 month ago) - Portable Kubernetes resource recommendation engine for Kedify Insights
 
@@ -60,13 +60,13 @@ k get cert -A
 
 #### 📓 Gists I wrote
 
-- [http scaler so](https://gist.github.com/ec183078d13e2741b4b320ad0834c76b) (3 weeks ago)
-- [otel scaler SO](https://gist.github.com/5a6ed8c0d1498ed04becb3e0c54d3976) (3 weeks ago)
+- [http scaler so](https://gist.github.com/ec183078d13e2741b4b320ad0834c76b) (4 weeks ago)
+- [otel scaler SO](https://gist.github.com/5a6ed8c0d1498ed04becb3e0c54d3976) (4 weeks ago)
 - [tig - blame before](https://gist.github.com/b9b8f2b5206313cfcfb87ca7fa516633) (7 months ago)
 
 #### ⭐ Recent Stars
 
-- [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (3 days ago)
+- [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (6 days ago)
 - [sarsonj/rodokmen-skill](https://github.com/sarsonj/rodokmen-skill) -  (1 month ago)
 - [andytoolbox/3d-nastroje](https://github.com/andytoolbox/3d-nastroje) - Bezplatné české nástroje pro 3D tisk v prohlížeči: text do STL, litofánie, QR klíčenky, vykrajovátka, SVG a reliéfy, dvojitý 3D nápis. (1 month ago)
 - [kubie-org/kubie](https://github.com/kubie-org/kubie) - A more powerful alternative to kubectx and kubens (2 months ago)
