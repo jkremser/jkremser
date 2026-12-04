@@ -44,10 +44,10 @@ k get cert -A
 #### 👷 Check out what I'm currently working on
 
 - :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (1 week ago)
-- :octocat: / [jkremser/roadtrip-slc-dallas](https://github.com/jkremser/roadtrip-slc-dallas) -  (2 weeks ago)
+- :octocat: / [jkremser/roadtrip-slc-dallas](https://github.com/jkremser/roadtrip-slc-dallas) -  (3 weeks ago)
 - :octocat: / [jkremser/dotfiles](https://github.com/jkremser/dotfiles) - ~/*  -  Configuration files (3 weeks ago)
-- :octocat: / [kedify/examples](https://github.com/kedify/examples) - Examples, guides and demos around KEDA (4 weeks ago)
-- :octocat: / [jkremser/splunk-flux-otel](https://github.com/jkremser/splunk-flux-otel) -  (4 weeks ago)
+- :octocat: / [kedify/examples](https://github.com/kedify/examples) - Examples, guides and demos around KEDA (1 month ago)
+- :octocat: / [jkremser/splunk-flux-otel](https://github.com/jkremser/splunk-flux-otel) -  (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
@@ -60,13 +60,13 @@ k get cert -A
 
 #### 📓 Gists I wrote
 
-- [http scaler so](https://gist.github.com/ec183078d13e2741b4b320ad0834c76b) (4 weeks ago)
-- [otel scaler SO](https://gist.github.com/5a6ed8c0d1498ed04becb3e0c54d3976) (4 weeks ago)
+- [http scaler so](https://gist.github.com/ec183078d13e2741b4b320ad0834c76b) (1 month ago)
+- [otel scaler SO](https://gist.github.com/5a6ed8c0d1498ed04becb3e0c54d3976) (1 month ago)
 - [tig - blame before](https://gist.github.com/b9b8f2b5206313cfcfb87ca7fa516633) (7 months ago)
 
 #### ⭐ Recent Stars
 
-- [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (6 days ago)
+- [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (1 week ago)
 - [sarsonj/rodokmen-skill](https://github.com/sarsonj/rodokmen-skill) -  (1 month ago)
 - [andytoolbox/3d-nastroje](https://github.com/andytoolbox/3d-nastroje) - Bezplatné české nástroje pro 3D tisk v prohlížeči: text do STL, litofánie, QR klíčenky, vykrajovátka, SVG a reliéfy, dvojitý 3D nápis. (1 month ago)
 - [kubie-org/kubie](https://github.com/kubie-org/kubie) - A more powerful alternative to kubectx and kubens (2 months ago)
