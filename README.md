@@ -46,8 +46,8 @@ k get cert -A
 - :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (1 week ago)
 - :octocat: / [jkremser/roadtrip-slc-dallas](https://github.com/jkremser/roadtrip-slc-dallas) -  (3 weeks ago)
 - :octocat: / [jkremser/dotfiles](https://github.com/jkremser/dotfiles) - ~/*  -  Configuration files (3 weeks ago)
-- :octocat: / [kedify/examples](https://github.com/kedify/examples) - Examples, guides and demos around KEDA (1 month ago)
 - :octocat: / [jkremser/splunk-flux-otel](https://github.com/jkremser/splunk-flux-otel) -  (1 month ago)
+- :octocat: / [kedify/examples](https://github.com/kedify/examples) - Examples, guides and demos around KEDA (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
@@ -57,6 +57,7 @@ k get cert -A
 
 #### 🔨 My recent Pull Requests
 
+- 💪 [Update values.yaml](https://github.com/kedify/otel-add-on/pull/262) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (3 days ago)
 
 #### 📓 Gists I wrote
 
