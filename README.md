@@ -43,8 +43,8 @@ k get cert -A
 
 #### 👷 Check out what I'm currently working on
 
-- :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (today)
-- :octocat: / [jkremser/roadtrip-slc-dallas](https://github.com/jkremser/roadtrip-slc-dallas) -  (4 weeks ago)
+- :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (3 days ago)
+- :octocat: / [jkremser/roadtrip-slc-dallas](https://github.com/jkremser/roadtrip-slc-dallas) -  (1 month ago)
 - :octocat: / [jkremser/dotfiles](https://github.com/jkremser/dotfiles) - ~/*  -  Configuration files (1 month ago)
 - :octocat: / [kedify/examples](https://github.com/kedify/examples) - Examples, guides and demos around KEDA (1 month ago)
 - :octocat: / [jkremser/splunk-flux-otel](https://github.com/jkremser/splunk-flux-otel) -  (1 month ago)
@@ -57,8 +57,9 @@ k get cert -A
 
 #### 🔨 My recent Pull Requests
 
-- 💪 [Add REST endpoints for querying the metric labels and their possible values](https://github.com/kedify/otel-add-on/pull/265) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (today)
-- 💪 [Use TLS &gt;1.3 with SecP384r1MLKEM1024 (key share group 4589)](https://github.com/kedify/otel-add-on/pull/264) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (1 day ago)
+- 💪 [Bumped the Collector subchart from 0.131.0 to 0.184.3](https://github.com/kedify/otel-add-on/pull/266) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (2 days ago)
+- 💪 [Add REST endpoints for querying the metric labels and their possible values](https://github.com/kedify/otel-add-on/pull/265) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (3 days ago)
+- 💪 [Use TLS &gt;1.3 with SecP384r1MLKEM1024 (key share group 4589)](https://github.com/kedify/otel-add-on/pull/264) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (4 days ago)
 
 #### 📓 Gists I wrote
 
@@ -68,8 +69,8 @@ k get cert -A
 
 #### ⭐ Recent Stars
 
-- [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (today)
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (1 day ago)
+- [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (3 days ago)
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (4 days ago)
 - [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (2 weeks ago)
 - [sarsonj/rodokmen-skill](https://github.com/sarsonj/rodokmen-skill) -  (1 month ago)
 
