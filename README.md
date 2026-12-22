@@ -43,23 +43,23 @@ k get cert -A
 
 #### 👷 Check out what I'm currently working on
 
-- :octocat: / [kedify/kedr](https://github.com/kedify/kedr) - Kubernetes Efficiency and Data-driven Recommender (3 days ago)
-- :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (3 days ago)
-- :octocat: / [kedify/recommender](https://github.com/kedify/recommender) - Portable Kubernetes resource recommendation engine for Kedify Insights (3 days ago)
+- :octocat: / [kedify/kedr](https://github.com/kedify/kedr) - Kubernetes Efficiency and Data-driven Recommender (6 days ago)
+- :octocat: / [kedify/otel-add-on](https://github.com/kedify/otel-add-on) - Bridge between OTel and KEDA api (6 days ago)
+- :octocat: / [kedify/recommender](https://github.com/kedify/recommender) - Portable Kubernetes resource recommendation engine for Kedify Insights (6 days ago)
 - :octocat: / [jkremser/roadtrip-slc-dallas](https://github.com/jkremser/roadtrip-slc-dallas) -  (1 month ago)
 - :octocat: / [jkremser/dotfiles](https://github.com/jkremser/dotfiles) - ~/*  -  Configuration files (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- 🎉 [kedify/otel-add-on](https://github.com/kedify/otel-add-on) ([v0.1.8](https://github.com/kedify/otel-add-on/releases/tag/v0.1.8), 3 days ago) - Bridge between OTel and KEDA api
-- 🎉 [kedify/kedr](https://github.com/kedify/kedr) ([v0.0.3](https://github.com/kedify/kedr/releases/tag/v0.0.3), 1 month ago) - Kubernetes Efficiency and Data-driven Recommender
-- 🎉 [kedify/recommender](https://github.com/kedify/recommender) ([v0.3.0](https://github.com/kedify/recommender/releases/tag/v0.3.0), 1 month ago) - Portable Kubernetes resource recommendation engine for Kedify Insights
+- 🎉 [kedify/otel-add-on](https://github.com/kedify/otel-add-on) ([v0.1.8](https://github.com/kedify/otel-add-on/releases/tag/v0.1.8), 6 days ago) - Bridge between OTel and KEDA api
+- 🎉 [kedify/kedr](https://github.com/kedify/kedr) ([v0.0.3](https://github.com/kedify/kedr/releases/tag/v0.0.3), 2 months ago) - Kubernetes Efficiency and Data-driven Recommender
+- 🎉 [kedify/recommender](https://github.com/kedify/recommender) ([v0.3.0](https://github.com/kedify/recommender/releases/tag/v0.3.0), 2 months ago) - Portable Kubernetes resource recommendation engine for Kedify Insights
 
 #### 🔨 My recent Pull Requests
 
-- 💪 [Add also count_distinct operation over time](https://github.com/kedify/otel-add-on/pull/269) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (4 days ago)
-- 💪 [Implement &#39;irate&#39; and &#39;increase&#39; operations over time](https://github.com/kedify/otel-add-on/pull/268) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (5 days ago)
-- 💪 [Upgrade OpenTelemetry Collector modules and migrate the OTLP gRPC receiver](https://github.com/kedify/otel-add-on/pull/267) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (5 days ago)
+- 💪 [Add also count_distinct operation over time](https://github.com/kedify/otel-add-on/pull/269) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (1 week ago)
+- 💪 [Implement &#39;irate&#39; and &#39;increase&#39; operations over time](https://github.com/kedify/otel-add-on/pull/268) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (1 week ago)
+- 💪 [Upgrade OpenTelemetry Collector modules and migrate the OTLP gRPC receiver](https://github.com/kedify/otel-add-on/pull/267) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (1 week ago)
 
 #### 📓 Gists I wrote
 
@@ -69,9 +69,9 @@ k get cert -A
 
 #### ⭐ Recent Stars
 
-- [kedify/predictor](https://github.com/kedify/predictor) - prophet server &amp; prediction controller (2 days ago)
+- [kedify/predictor](https://github.com/kedify/predictor) - prophet server &amp; prediction controller (5 days ago)
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (1 week ago)
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (1 week ago)
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. (1 week ago)
 - [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (3 weeks ago)
 
 #### 💬 Feedback
