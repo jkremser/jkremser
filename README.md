@@ -58,8 +58,8 @@ k get cert -A
 #### 🔨 My recent Pull Requests
 
 - 💪 [Add also count_distinct operation over time](https://github.com/kedify/otel-add-on/pull/269) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (1 week ago)
-- 💪 [Implement &#39;irate&#39; and &#39;increase&#39; operations over time](https://github.com/kedify/otel-add-on/pull/268) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (1 week ago)
-- 💪 [Upgrade OpenTelemetry Collector modules and migrate the OTLP gRPC receiver](https://github.com/kedify/otel-add-on/pull/267) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (1 week ago)
+- 💪 [Implement &#39;irate&#39; and &#39;increase&#39; operations over time](https://github.com/kedify/otel-add-on/pull/268) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (2 weeks ago)
+- 💪 [Upgrade OpenTelemetry Collector modules and migrate the OTLP gRPC receiver](https://github.com/kedify/otel-add-on/pull/267) on [kedify/otel-add-on](https://github.com/kedify/otel-add-on) (2 weeks ago)
 
 #### 📓 Gists I wrote
 
