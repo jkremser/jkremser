@@ -63,8 +63,8 @@ k get cert -A
 
 #### 📓 Gists I wrote
 
-- [http scaler so](https://gist.github.com/ec183078d13e2741b4b320ad0834c76b) (1 month ago)
-- [otel scaler SO](https://gist.github.com/5a6ed8c0d1498ed04becb3e0c54d3976) (1 month ago)
+- [http scaler so](https://gist.github.com/ec183078d13e2741b4b320ad0834c76b) (2 months ago)
+- [otel scaler SO](https://gist.github.com/5a6ed8c0d1498ed04becb3e0c54d3976) (2 months ago)
 - [tig - blame before](https://gist.github.com/b9b8f2b5206313cfcfb87ca7fa516633) (8 months ago)
 
 #### ⭐ Recent Stars
